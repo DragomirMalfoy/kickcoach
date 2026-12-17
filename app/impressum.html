@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Impressum · KickCoach</title>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Archivo Black';font-style:normal;font-display:swap;font-weight:400;src:url(fonts/archivo-black-latin-400-normal.woff2) format('woff2')}
+:root{--bg:#0A0E1A;--surface:#121829;--line:rgba(255,255,255,.08);--text:#EEF1F7;--muted:#8E9AB3;--accent:#C6FF3D;--accent-text:#C6FF3D;--warn:#FFB020;--warn-soft:rgba(255,176,32,.14);color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#F2F4F8;--surface:#fff;--line:rgba(10,14,26,.09);--text:#0A0E1A;--muted:#4F5B73;--accent-text:#3E6A00;--warn:#A86A00;--warn-soft:rgba(255,176,32,.18);color-scheme:light}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:16px/1.55 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:calc(22px + env(safe-area-inset-top)) 20px 48px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.mark{width:38px;height:38px;border-radius:11px;background:var(--accent);color:#0A0E1A;display:grid;place-items:center;font-family:'Archivo Black',system-ui;font-size:20px;transform:rotate(-6deg)}
+.wordmark{font-family:'Archivo Black',system-ui;font-size:21px;letter-spacing:-.6px}.wordmark b{color:var(--accent-text);font-weight:400}
+h1{font-family:'Archivo Black',system-ui;font-size:30px;line-height:1.1;letter-spacing:-.8px;margin-bottom:10px}
+h2{font-size:19px;margin:28px 0 8px}
+h3{font-size:16px;margin:18px 0 6px}
+p,li{margin-bottom:8px}ul{padding-left:20px}
+.draft{background:var(--warn-soft);border:1.5px solid var(--warn);border-radius:14px;padding:12px 14px;font-weight:650;margin:14px 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+.muted{color:var(--muted)}.ph{background:var(--warn-soft);border-radius:6px;padding:0 4px;font-weight:650}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0}td,th{text-align:left;vertical-align:top;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:650}
+a{color:var(--accent-text)}
+footer{margin-top:36px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body><main>
+<div class="brand"><div class="mark">K</div><div class="wordmark">Kick<b>Coach</b></div></div>
+<h1>Impressum</h1>
+<div class="draft">Entwurf – vor Go-Live rechtlich prüfen. Alle markierten Platzhalter müssen ersetzt werden.</div>
+<p class="muted">Offenlegung und Angaben zum Diensteanbieter <span class="ph">[Rechtsgrundlagen prüfen, z. B. § 5 ECG, § 25 MedienG]</span></p>
+<div class="card">
+<p><b>Medieninhaber und Betreiber:</b> <span class="ph">[NAME / VEREIN / FIRMA]</span></p>
+<p><b>Anschrift:</b> <span class="ph">[ANSCHRIFT]</span></p>
+<p><b>Kontakt:</b> <span class="ph">[KONTAKT – E-Mail, Telefon]</span></p>
+<p><b>Rechtsform, Register, UID:</b> <span class="ph">[falls zutreffend]</span></p>
+<p><b>Vertretungsbefugt:</b> <span class="ph">[falls zutreffend]</span></p>
+<p><b>Unternehmensgegenstand bzw. Vereinszweck:</b> <span class="ph">[ANGABE]</span></p>
+<p><b>Grundlegende Richtung:</b> Informationen und Werkzeuge für Nachwuchstrainerinnen und -trainer</p>
+</div>
+<p>Spielregel-Angaben in der App: Quelle „ÖFB – Vorschriften für den Nachwuchsspielbetrieb, gültig ab 1.7.2024“. Angaben ohne Gewähr.</p>
+<p>Schriften: Inter und Archivo Black, lizenziert unter der SIL Open Font License 1.1 (siehe <a href="fonts/OFL-Inter.txt">OFL-Inter.txt</a>, <a href="fonts/OFL-ArchivoBlack.txt">OFL-ArchivoBlack.txt</a>).</p>
+<footer><a href="./">Zur App</a> · <a href="datenschutz.html">Datenschutz</a></footer>
+</main></body></html>

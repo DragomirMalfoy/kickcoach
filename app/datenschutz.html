@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Datenschutz · KickCoach</title>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Archivo Black';font-style:normal;font-display:swap;font-weight:400;src:url(fonts/archivo-black-latin-400-normal.woff2) format('woff2')}
+:root{--bg:#0A0E1A;--surface:#121829;--line:rgba(255,255,255,.08);--text:#EEF1F7;--muted:#8E9AB3;--accent:#C6FF3D;--accent-text:#C6FF3D;--warn:#FFB020;--warn-soft:rgba(255,176,32,.14);color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#F2F4F8;--surface:#fff;--line:rgba(10,14,26,.09);--text:#0A0E1A;--muted:#4F5B73;--accent-text:#3E6A00;--warn:#A86A00;--warn-soft:rgba(255,176,32,.18);color-scheme:light}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:16px/1.55 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:calc(22px + env(safe-area-inset-top)) 20px 48px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.mark{width:38px;height:38px;border-radius:11px;background:var(--accent);color:#0A0E1A;display:grid;place-items:center;font-family:'Archivo Black',system-ui;font-size:20px;transform:rotate(-6deg)}
+.wordmark{font-family:'Archivo Black',system-ui;font-size:21px;letter-spacing:-.6px}.wordmark b{color:var(--accent-text);font-weight:400}
+h1{font-family:'Archivo Black',system-ui;font-size:30px;line-height:1.1;letter-spacing:-.8px;margin-bottom:10px}
+h2{font-size:19px;margin:28px 0 8px}
+h3{font-size:16px;margin:18px 0 6px}
+p,li{margin-bottom:8px}ul{padding-left:20px}
+.draft{background:var(--warn-soft);border:1.5px solid var(--warn);border-radius:14px;padding:12px 14px;font-weight:650;margin:14px 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+.muted{color:var(--muted)}.ph{background:var(--warn-soft);border-radius:6px;padding:0 4px;font-weight:650}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0}td,th{text-align:left;vertical-align:top;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:650}
+a{color:var(--accent-text)}
+footer{margin-top:36px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body><main>
+<div class="brand"><div class="mark">K</div><div class="wordmark">Kick<b>Coach</b></div></div>
+<h1>Datenschutzerklärung</h1>
+<div class="draft">Entwurf – vor Go-Live rechtlich prüfen. Alle markierten Platzhalter müssen ersetzt werden.</div>
+<p class="muted">Stand: <span class="ph">[DATUM]</span> · gilt für die App KickCoach (Trainer-App, Eltern-Links, Trainerteam)</p>
+
+<h2>1. Wer ist verantwortlich?</h2>
+<p>Verantwortlich für die Verarbeitung ist der Verein bzw. die Trainerin oder der Trainer, die KickCoach für ein Team nutzen:</p>
+<div class="card"><span class="ph">[VERANTWORTLICHER]</span> – Name/Verein, Anschrift<br>Kontakt: <span class="ph">[KONTAKT]</span></div>
+<p>Die Betreiberin bzw. der Betreiber von KickCoach (<span class="ph">[BETREIBER]</span>) stellt die App bereit und verarbeitet Daten der Online-Funktionen voraussichtlich als Auftragsverarbeiter im Auftrag des Verantwortlichen <span class="ph">[Rollen und Auftragsverarbeitungsvertrag prüfen]</span>.</p>
+
+<h2>2. Kurz gesagt</h2>
+<ul>
+<li>Fast alle Daten liegen <b>nur auf dem Handy der Trainerin oder des Trainers</b> (Browser-Speicher).</li>
+<li>Für Kinder ist nur der <b>Vorname</b> nötig. Keine Fotos, keine Leistungsbewertungen, keine Rankings, keine Werbung, keine Tracker.</li>
+<li>Online-Funktionen (Eltern-Links, Trainerteam, Feedback) sind <b>optional</b>. Pseudonyme Nutzungskennzahlen und die Spracheingabe per Mikrofon gibt es nur mit ausdrücklicher Einwilligung (Standard: aus).</li>
+<li>Schriften und Programmcode kommen vom eigenen Server – keine Anfragen an fremde Dienste. Einzige Ausnahme: Wenn du der Spracheingabe per Mikrofon zustimmst, erkennt der Spracherkennungsdienst deines Browsers bzw. Handys deine Sprache (siehe 3.6).</li>
+</ul>
+
+<h2>3. Für Trainerinnen und Trainer</h2>
+<h3>3.1 Daten auf dem eigenen Gerät</h3>
+<p>Team (Name, Verein, Altersklasse, Wappen, Trainingsort Platz/Halle/Funcourt mit Material), Kinder (Vorname, optional Nachname, Geburtstag, Position), Notizen, Eltern-Kontakte, Entwicklungsfelder, Termine, Zu- und Absagen, Anwesenheit, Trainings, Spiele mit Einsatzzeiten, Feedback-Entwürfe sowie welche Trainertipps gezeigt, bewertet oder ausgeblendet wurden. Diese Daten verlassen das Gerät nur, wenn du eine der Online-Funktionen nutzt oder selbst ein Backup bzw. einen Export teilst. Die Auswertung der Einsatzzeiten über die Saison berechnet die App auf dem Gerät aus den erfassten Spielen; sie ist nur für das Trainerteam sichtbar und erscheint nie in Nachrichten an Eltern.</p>
+<p><b>Spracheingabe (ab Version 1.6):</b> Beim Erstellen eines Trainings kannst du einen Satz tippen oder sprechen (z. B. „60 Minuten Passen in der Halle“). KickCoach wertet den Text nur auf deinem Gerät aus, speichert ihn nicht und sendet ihn nicht an den KickCoach-Server. Sprechen geht auf zwei Wegen: über das Mikrofon deiner Handy-Tastatur – das ist eine Funktion deines Betriebssystems bzw. deiner Tastatur-App (z. B. Apple oder Google), je nach Gerät und Einstellungen geht die Sprache dafür an deren Server und es gelten deren Datenschutzbestimmungen – oder ab Version 1.7 über den Mikrofon-Knopf in KickCoach, nur mit deiner Einwilligung (siehe 3.6). Namen von Kindern sind für die Spracheingabe nicht nötig.</p>
+<p><b>Backups:</b> Eine Backup-Datei enthält alle Daten des Geräts – auch Kinderdaten, Eltern-Kontakte, Notfall-Infos und die Schlüssel des Trainerteams. Du kannst sie mit einem Passwort verschlüsseln (AES-GCM, Schlüssel per PBKDF2 aus dem Passwort abgeleitet). Ohne Passwort lässt sich ein verschlüsseltes Backup nicht wiederherstellen.</p>
+<p><b>Notfall-Info (optional):</b> Angaben zur Gesundheit eines Kindes sind besonders geschützte Daten. Sie werden nur mit Zustimmung der Eltern gespeichert (Datum der Zustimmung wird vermerkt), bleiben ausschließlich auf dem Gerät und werden nie im Trainerteam oder am Server gespeichert. <span class="ph">[Rechtsgrundlage und Form der Einwilligung prüfen]</span></p>
+<h3>3.2 Eltern-Links (optional)</h3>
+<p>Teilst du einen Termin per Link, werden am Server gespeichert: Termin-Infos (Team, Verein, Wappen, Art, Titel, Datum, Uhrzeit, Ort, Info-Text), die Kinderliste als <b>Vorname + Initiale</b> und die Antworten der Eltern (kommt/kommt nicht, optionale Nachricht). Bei abgesagten Terminen zusätzlich der Absagegrund. Für Termine der nächsten 48 Stunden fragt die App die Antworten beim Öffnen häufiger ab, um kurzfristige Absagen anzuzeigen – dabei werden keine zusätzlichen Daten gespeichert. Erinnerungen an Eltern ohne Rückmeldung verschickst du selbst über WhatsApp oder das Teilen-Menü: an die gespeicherte Nummer der Eltern eines Kindes mit dessen Vornamen, an Gruppen nur ohne Namen.</p>
+<h3>3.3 Trainerteam (optional)</h3>
+<p>Team, Kader (Name, Geburtstag, Position), Termine, Zu- und Absagen, Anwesenheit, Trainings und Spiele werden <b>Ende-zu-Ende-verschlüsselt</b> zwischen den Geräten des Trainerteams abgeglichen. Der Server sieht nur verschlüsselte Daten sowie die Namen der Trainer:innen im Team. Notizen, Notfall-Info, Eltern-Kontakte und Entwicklungsfelder werden nie geteilt.</p>
+<h3>3.4 Feedback und Fehlermeldungen (optional)</h3>
+<p>Wenn du Feedback sendest: dein Text, Screen, Gerätetyp, App-Version, Altersklasse sowie eine zufällige Kennung dieser Installation. Deinen Namen und den Teamnamen nur, wenn du „Meinen Namen mitsenden“ einschaltest (Standard: aus). Bei „Problem“ werden bis zu 5 technische Fehlermeldungen angehängt. Mit eingerichteten Online-Funktionen werden neue Fehlermeldungen höchstens einmal pro Stunde gebündelt gesendet – nur Technik (Meldung, Programmstelle, Screen, Version, Zeitpunkt), keine Inhalte und keine Namen.</p>
+
+<h3>3.5 Pseudonyme Nutzungskennzahlen (nur mit Einwilligung)</h3>
+<p>Nur wenn du in der App ausdrücklich zustimmst (Standard: aus), sendet KickCoach höchstens einmal am Tag Wochenwerte an den Server: App-Version, Altersklasse, Rolle (allein, Cheftrainer, Co-Trainer), Kadergröße in Stufen, aktive Tage, erstellte (davon per Spracheingabe und davon mit dem Mikrofon in der App), gestartete und abgeschlossene Trainings getrennt nach Platz, Halle und Funcourt, Durchschnitt der Bewertungen, Anteil „wieder verwenden“, Kennungen getauschter und ausgeblendeter Übungen aus der Bibliothek, Anzahl geteilter Eltern-Links und deren Rücklauf (Antworten im Verhältnis zur Kadergröße, getrennt nach Training und Spiel), abgesagte Termine, erfasste Spiele und Turniere, gezeigte und als hilfreich bewertete Tipps sowie einmalig die Zeit bis zum ersten Plan und zum ersten Training.</p>
+<p>Verknüpft werden die Werte mit einer <b>zufälligen Kennung</b>, die bei der Einwilligung neu erzeugt wird und nicht mit der Feedback-Kennung übereinstimmt. Das ist <b>pseudonym, nicht anonym</b>. Es werden keine Namen, keine Freitexte, keine Spieler- oder Termin-Kennungen und keine Kontakte übertragen. Zweck: Verbesserung der Pilotversion. Speicherdauer: 12 Monate. Widerruf jederzeit unter Mehr → Pilot → Nutzungskennzahlen – die Werte am Server werden dann sofort gelöscht (ohne Internet, sobald das Gerät wieder online ist).</p>
+
+<h3 id="spracheingabe">3.6 Spracheingabe per Mikrofon (nur mit Einwilligung)</h3>
+<p>Ab Version 1.7 hat KickCoach beim Erstellen eines Trainings einen eigenen Mikrofon-Knopf. Beim ersten Antippen fragt die App, ob du einverstanden bist; danach fragt dein Browser bzw. Handy einmal nach der Freigabe des Mikrofons. Ohne Einwilligung bleibt das Mikrofon aus – du kannst den Satz weiterhin tippen oder das Mikrofon deiner Tastatur nutzen.</p>
+<ul>
+<li><b>Was passiert:</b> Nur nach deinem Tippen und nur solange das Mikrofon an ist (bis zum Ende deines Satzes, höchstens 20 Sekunden), wandelt der Spracherkennungsdienst deines Browsers bzw. Betriebssystems deine Sprache in Text um. KickCoach nimmt dabei selbst keinen Ton auf und erhält vom Browser nur den erkannten Text.</li>
+<li><b>Wer die Sprache erkennt:</b> Das hängt von deinem Gerät ab – z. B. Google (Chrome, Android), Apple (Safari, iPhone, iPad) oder Microsoft (Edge). Diese Anbieter verarbeiten dafür deine Sprachaufnahme und technische Daten (z. B. IP-Adresse, eingestellte Sprache), meist auf ihren Servern, auf manchen Geräten direkt auf dem Gerät. Dabei kann es zu einer Übermittlung in Drittländer wie die USA kommen <span class="ph">[Drittlandübermittlung prüfen – z. B. EU-U.S. Data Privacy Framework des jeweiligen Anbieters oder ausdrückliche Einwilligung nach Art. 49 Abs. 1 lit. a DSGVO]</span>. Für diese Verarbeitung gelten auch die Datenschutzbestimmungen des jeweiligen Anbieters <span class="ph">[Rolle der Anbieter prüfen (voraussichtlich eigene Verantwortliche) und Links zu deren Datenschutzhinweisen ergänzen]</span>.</li>
+<li><b>Was KickCoach speichert:</b> nur auf deinem Gerät, dass und wann du eingewilligt hast. Weder Ton noch erkannter Text werden gespeichert oder an den KickCoach-Server bzw. das Trainerteam gesendet. Aus dem Text übernimmt die App nur die Einstellungen für das Training (z. B. Dauer, Ort, Schwerpunkt, Anzahl der Kinder).</li>
+<li><b>Bitte:</b> Nenne keine Namen von Kindern oder andere persönliche Angaben – für die Spracheingabe sind sie nicht nötig.</li>
+<li><b>Zweck:</b> ein Training per Sprache einstellen. <b>Rechtsgrundlage:</b> deine Einwilligung <span class="ph">[Art. 6 Abs. 1 lit. a DSGVO; Zugriff auf das Mikrofon des Endgeräts ggf. § 165 Abs. 3 TKG 2021 – prüfen]</span>.</li>
+<li><b>Widerruf:</b> jederzeit unter Mehr → Datenschutz → Spracheingabe per Mikrofon, mit Wirkung für die Zukunft. Danach startet KickCoach das Mikrofon erst nach einer neuen Einwilligung. Die Mikrofon-Freigabe selbst kannst du zusätzlich in den Einstellungen deines Browsers bzw. Handys entziehen.</li>
+<li><b>App aus dem Google Play Store bzw. Apple App Store (nach der Pilotphase):</b> Dort übernimmt die Spracherkennung des Betriebssystems (Google bzw. Apple) diese Aufgabe – wo das Gerät es unterstützt, direkt auf dem Gerät. Einwilligung und Widerruf funktionieren dort genauso. <span class="ph">[Vor der Veröffentlichung im Store für die native App prüfen und anpassen: Anbieter, Verarbeitung auf dem Gerät, Angaben im Store]</span></li>
+</ul>
+
+<h2>4. Für Eltern</h2>
+<p>Über den Link eines Termins könnt ihr ohne Konto zu- oder absagen. Gespeichert werden eure Antwort und eine optionale Nachricht an den Trainer. Auf eurem Gerät merkt sich der Browser, für welches Kind ihr zuletzt geantwortet habt (nur eine zufällige Kennung, kein Name). Eure Antwort könnt ihr jederzeit über „Meine Antwort löschen“ entfernen.</p>
+<p>Kontaktdaten, die ihr dem Trainer gebt, liegen nur auf dessen Handy.</p>
+
+<h2>5. Zwecke und Rechtsgrundlagen</h2>
+<table>
+<tr><th>Zweck</th><th>Rechtsgrundlage</th></tr>
+<tr><td>Trainings- und Teamorganisation</td><td><span class="ph">[RECHTSGRUNDLAGE – z. B. Art. 6 Abs. 1 lit. … DSGVO, prüfen]</span></td></tr>
+<tr><td>Zu- und Absagen per Eltern-Link</td><td><span class="ph">[RECHTSGRUNDLAGE prüfen]</span></td></tr>
+<tr><td>Notfall-Info</td><td><span class="ph">[Einwilligung der Eltern – Art. 9 DSGVO, prüfen]</span></td></tr>
+<tr><td>Trainerteam</td><td><span class="ph">[RECHTSGRUNDLAGE prüfen]</span></td></tr>
+<tr><td>Feedback und Fehlermeldungen zur Verbesserung der App</td><td><span class="ph">[RECHTSGRUNDLAGE prüfen]</span></td></tr>
+<tr><td>Pseudonyme Nutzungskennzahlen</td><td><span class="ph">[Einwilligung – Art. 6 Abs. 1 lit. a DSGVO und § 165 Abs. 3 TKG 2021, prüfen]</span></td></tr>
+<tr><td>Spracheingabe per Mikrofon</td><td><span class="ph">[Einwilligung – Art. 6 Abs. 1 lit. a DSGVO, ggf. § 165 Abs. 3 TKG 2021 und Art. 49 Abs. 1 lit. a DSGVO, prüfen]</span></td></tr>
+</table>
+
+<h2>6. Wo die Daten liegen</h2>
+<ul>
+<li><b>Gerät:</b> Browser-Speicher auf dem Handy der Trainerin oder des Trainers.</li>
+<li><b>Online-Funktionen:</b> Datenbank bei <span class="ph">[HOSTING]</span> (Supabase), Region EU – Frankfurt (eu-central-1).</li>
+<li><b>Spracheingabe per Mikrofon (nur mit Einwilligung):</b> Die Sprache verarbeitet der Spracherkennungsdienst deines Browsers bzw. Handys (z. B. Google, Apple, Microsoft), je nach Anbieter auch außerhalb der EU <span class="ph">[prüfen]</span>. Bei KickCoach liegt dazu nur der Zeitpunkt der Einwilligung auf deinem Gerät.</li>
+<li><b>Webseite der App:</b> im Pilot GitHub Pages (GitHub, Inc., USA); GitHub protokolliert die IP-Adresse der Aufrufe aus Sicherheitsgründen <span class="ph">[Drittlandübermittlung (EU-U.S. Data Privacy Framework) und Rechtsgrundlage prüfen; für den Go-Live ist ein EU-Webspace vorgesehen]</span>. Beim Aufruf werden technisch notwendige Verbindungsdaten (z. B. IP-Adresse) verarbeitet.</li>
+</ul>
+
+<h2>7. Wie lange?</h2>
+<ul>
+<li>Eltern-Links und Antworten: automatisch <b>14 Tage nach dem Termin</b> gelöscht.</li>
+<li>Trainerteam: beim Auflösen sofort, sonst <b>180 Tage nach der letzten Änderung</b>.</li>
+<li>Feedback und Fehlermeldungen: <b>nach 12 Monaten</b> gelöscht.</li>
+<li>Nutzungskennzahlen: <b>nach 12 Monaten</b> gelöscht, beim Widerruf sofort.</li>
+<li>Spracheingabe: Ton und Text speichert KickCoach <b>gar nicht</b>. Der Zeitpunkt der Einwilligung bleibt auf dem Gerät, bis du widerrufst oder alle Daten löschst. Wie lange der Spracherkennungsdienst Daten aufbewahrt, regeln die Bestimmungen des jeweiligen Anbieters <span class="ph">[prüfen]</span>.</li>
+<li>Daten auf dem Gerät: bis du sie löschst – pro Kind („Vollständig löschen“) oder komplett („Alle Daten löschen“, entfernt mit Internet auch dein Feedback und deine Nutzungskennzahlen am Server). Der Saisonwechsel-Assistent hilft beim Aufräumen.</li>
+</ul>
+
+<h2>8. Auftragsverarbeiter und weitere Empfänger</h2>
+<ul>
+<li><span class="ph">[BETREIBER]</span> – Bereitstellung der App und der Online-Funktionen <span class="ph">[Auftragsverarbeitungsvertrag nach Art. 28 DSGVO prüfen]</span></li>
+<li>Supabase – Datenbank für Online-Funktionen, als Unterauftragsverarbeiter <span class="ph">[HOSTING, Vertrag und Region prüfen]</span></li>
+<li>Spracherkennungsdienst des Browsers bzw. Betriebssystems (z. B. Google, Apple, Microsoft) – nur bei der Spracheingabe per Mikrofon mit Einwilligung <span class="ph">[Rolle prüfen: voraussichtlich eigener Verantwortlicher des Anbieters, kein Auftragsverarbeiter]</span></li>
+<li>GitHub, Inc. (GitHub Pages) – Auslieferung der Web-App im Pilot <span class="ph">[Rolle prüfen: Auftragsverarbeiter oder eigener Verantwortlicher; nach dem Umzug den EU-Hoster eintragen]</span></li>
+</ul>
+
+<h2>9. Eure Rechte</h2>
+<p>Ihr habt das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Der Trainer kann die Daten eines Kindes mit „Daten exportieren“ als lesbare Datei bereitstellen. Wendet euch an: <span class="ph">[KONTAKT]</span>.</p>
+
+<h2>10. Beschwerde</h2>
+<p>Ihr könnt euch bei der Österreichischen Datenschutzbehörde (dsb.gv.at) beschweren.</p>
+
+<h2>11. Kontakt</h2>
+<p><span class="ph">[VERANTWORTLICHER]</span> · <span class="ph">[KONTAKT]</span></p>
+
+<footer><a href="./">Zur App</a> · <a href="impressum.html">Impressum</a></footer>
+</main></body></html>

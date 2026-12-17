@@ -1,0 +1,4 @@
+# KickCoach – Test-Hosting auf statichost.eu
+# Kein Build-Schritt. Veröffentlicht wird NUR der Ordner app/.
+# docs/, supabase/ und alles andere bleibt privat im Repository.
+public: app
